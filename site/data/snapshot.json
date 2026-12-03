@@ -1,0 +1,2285 @@
+{
+ "generated_at": "2026-12-03T19:15:18+00:00",
+ "source": "CoinGecko API (public treasury endpoints) + Solana mainnet RPC",
+ "assets": {
+  "solana": {
+   "label": "SOL",
+   "spot": 67.49323976244547,
+   "total_holdings_all_companies": 18822495.38,
+   "total_value_usd_all_companies": 1270391193.609862,
+   "companies_listed_by_coingecko": 24,
+   "companies_analysed": 22,
+   "weighted_avg_cost": 170.68392224911366,
+   "records": [
+    {
+     "id": "forward-industries",
+     "name": "Forward Industries",
+     "symbol": "FWDI.US",
+     "country": "US",
+     "website": "https://forwardindustries.com/investors/press-releases/",
+     "coin": "solana",
+     "amount": 8727694.0,
+     "value_usd": 589368664.3169099,
+     "spot": 67.52856645946912,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 1.472,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 589368664.3169099,
+     "m_nav": 0.46,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 50,
+     "risk_tier": "Elevated",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 30.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "defi-dev",
+     "name": "DeFi Development Corp.",
+     "symbol": "DFDV.US",
+     "country": "US",
+     "website": "https://defidevcorp.com/",
+     "coin": "solana",
+     "amount": 2600948.0,
+     "value_usd": 175229963.55974162,
+     "spot": 67.3715751178961,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.439,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 175229963.55974162,
+     "m_nav": 0.77,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 34,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 13.8,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "upexi",
+     "name": "Upexi",
+     "symbol": "UPXI.US",
+     "country": "US",
+     "website": "https://www.upexi.com/",
+     "coin": "solana",
+     "amount": 2173204.0,
+     "value_usd": 146412176.53251228,
+     "spot": 67.3715751178961,
+     "entry_usd": 325341218.0,
+     "avg_cost": 149.7057883199184,
+     "pct_of_supply": 0.367,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 146412176.53251228,
+     "m_nav": 1.61,
+     "pnl_usd": -178929041.46748772,
+     "pnl_pct": -0.5499734788215114,
+     "breakeven_rally": 1.2220912611578774,
+     "buffer": 0.0,
+     "underwater": true,
+     "risk_score": 48,
+     "risk_tier": "Elevated",
+     "risk_parts": {
+      "cost_basis": 47.9,
+      "mnav": 0.0,
+      "opacity": 0.0
+     }
+    },
+    {
+     "id": "solana-company",
+     "name": "Solana Company",
+     "symbol": "HSDT.US",
+     "country": "US",
+     "website": "https://www.solanacompany.co/",
+     "coin": "solana",
+     "amount": 2064717.0,
+     "value_usd": 139103236.4626971,
+     "spot": 67.3715751178961,
+     "entry_usd": 455149000.0,
+     "avg_cost": 220.44134862065843,
+     "pct_of_supply": 0.348,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 139103236.4626971,
+     "m_nav": null,
+     "pnl_usd": -316045763.5373029,
+     "pnl_pct": -0.6943786837657622,
+     "breakeven_rally": 2.2720230785000894,
+     "buffer": 0.0,
+     "underwater": true,
+     "risk_score": 50,
+     "risk_tier": "Elevated",
+     "risk_parts": {
+      "cost_basis": 50.0,
+      "mnav": 0.0,
+      "opacity": 0.0
+     }
+    },
+    {
+     "id": "galaxy-digital-holdings-ltd",
+     "name": "Galaxy Digital Holdings Ltd",
+     "symbol": "GLXY.US",
+     "country": "US",
+     "website": "https://www.galaxy.com/",
+     "coin": "solana",
+     "amount": 760835.0,
+     "value_usd": 51243230.43990359,
+     "spot": 67.35130539460407,
+     "entry_usd": 96870000.0,
+     "avg_cost": 127.3206411376974,
+     "pct_of_supply": 0.128,
+     "share_of_treasury": 3.735,
+     "total_treasury_usd": 1371861338.0807705,
+     "m_nav": 5.66,
+     "pnl_usd": -45626769.56009641,
+     "pnl_pct": -0.4710103185722764,
+     "breakeven_rally": 0.8903960419436479,
+     "buffer": 0.0,
+     "underwater": true,
+     "risk_score": 45,
+     "risk_tier": "Elevated",
+     "risk_parts": {
+      "cost_basis": 44.6,
+      "mnav": 0.0,
+      "opacity": 0.0
+     }
+    },
+    {
+     "id": "yueda-digital-holding",
+     "name": "Yueda Digital Holding",
+     "symbol": "YDKG.US",
+     "country": "KY",
+     "website": "http://www.airnetgroup.cn/",
+     "coin": "solana",
+     "amount": 749965.0,
+     "value_usd": 50511121.75026424,
+     "spot": 67.35130539460407,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.126,
+     "share_of_treasury": 40.666,
+     "total_treasury_usd": 124211096.00168614,
+     "m_nav": null,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "sol-strategies",
+     "name": "SOL Strategies",
+     "symbol": "HODL.CN",
+     "country": "CA",
+     "website": "https://solstrategies.io/",
+     "coin": "solana",
+     "amount": 533040.0,
+     "value_usd": 35900939.82753975,
+     "spot": 67.35130539460407,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.09,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 35900939.82753975,
+     "m_nav": 2.09,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "phoenix-group-plc",
+     "name": "Phoenix Group PLC",
+     "symbol": "PHX.AD",
+     "country": "AE",
+     "website": "https://phoenixgroupuae.com/",
+     "coin": "solana",
+     "amount": 508074.0,
+     "value_usd": 34219447.137058064,
+     "spot": 67.35130539460407,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.086,
+     "share_of_treasury": 50.846,
+     "total_treasury_usd": 67299542.85644646,
+     "m_nav": null,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "bitgo-holdings",
+     "name": "BitGo Holdings",
+     "symbol": "BTGO.US",
+     "country": "US",
+     "website": "https://www.bitgo.com/",
+     "coin": "solana",
+     "amount": 318375.0,
+     "value_usd": 21442971.85500707,
+     "spot": 67.35130539460407,
+     "entry_usd": 34833000.0,
+     "avg_cost": 109.40871613663133,
+     "pct_of_supply": 0.054,
+     "share_of_treasury": 9.732,
+     "total_treasury_usd": 220336402.28015977,
+     "m_nav": null,
+     "pnl_usd": -13390028.144992929,
+     "pnl_pct": -0.38440640039597307,
+     "breakeven_rally": 0.6244483383895443,
+     "buffer": 0.0,
+     "underwater": true,
+     "risk_score": 41,
+     "risk_tier": "Elevated",
+     "risk_parts": {
+      "cost_basis": 41.0,
+      "mnav": 0.0,
+      "opacity": 0.0
+     }
+    },
+    {
+     "id": "defi-technologies",
+     "name": "DeFi Technologies",
+     "symbol": "DEFI.NE",
+     "country": "CA",
+     "website": "https://defi.tech/",
+     "coin": "solana",
+     "amount": 61000.0,
+     "value_usd": 4108429.629070848,
+     "spot": 67.35130539460407,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.01,
+     "share_of_treasury": 2.903,
+     "total_treasury_usd": 141541563.24681568,
+     "m_nav": 1.27,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "classover-holdings",
+     "name": "KIDZ AI Inc (formerly Classover Holdings)",
+     "symbol": "KIDZ.US",
+     "country": "US",
+     "website": "https://classover.com/en/investor-relations/",
+     "coin": "solana",
+     "amount": 57793.0,
+     "value_usd": 3892060.7013888615,
+     "spot": 67.34484628568964,
+     "entry_usd": 8550000.0,
+     "avg_cost": 147.94179225857803,
+     "pct_of_supply": 0.01,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 3892060.7013888615,
+     "m_nav": null,
+     "pnl_usd": -4657939.298611138,
+     "pnl_pct": -0.5447882220597823,
+     "breakeven_rally": 1.196779715421442,
+     "buffer": 0.0,
+     "underwater": true,
+     "risk_score": 48,
+     "risk_tier": "Elevated",
+     "risk_parts": {
+      "cost_basis": 47.7,
+      "mnav": 0.0,
+      "opacity": 0.0
+     }
+    },
+    {
+     "id": "mobcast-holdings-inc",
+     "name": "WIZE Inc (formerly Mobcast Holdings Inc.)",
+     "symbol": "3664.T",
+     "country": "JP",
+     "website": "https://wize-inc.jp",
+     "coin": "solana",
+     "amount": 50811.67,
+     "value_usd": 3421904.105669188,
+     "spot": 67.34484628568964,
+     "entry_usd": 5796190.66,
+     "avg_cost": 114.0720362074303,
+     "pct_of_supply": 0.009,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 3421904.105669188,
+     "m_nav": null,
+     "pnl_usd": -2374286.5543308123,
+     "pnl_pct": -0.40962878787200074,
+     "breakeven_rally": 0.6938495296806386,
+     "buffer": 0.0,
+     "underwater": true,
+     "risk_score": 42,
+     "risk_tier": "Elevated",
+     "risk_parts": {
+      "cost_basis": 42.1,
+      "mnav": 0.0,
+      "opacity": 0.0
+     }
+    },
+    {
+     "id": "bit-mining",
+     "name": "SOLAI Limited (formerly BIT Mining)",
+     "symbol": "SLAI.US",
+     "country": "US",
+     "website": "https://solai.com/",
+     "coin": "solana",
+     "amount": 44412.0,
+     "value_usd": 2990919.3132400485,
+     "spot": 67.34484628568964,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.007,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 2990919.3132400485,
+     "m_nav": null,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "torrent-capital",
+     "name": "Torrent Capital",
+     "symbol": "TORR.V",
+     "country": "CA",
+     "website": "https://torrentcapital.ca/",
+     "coin": "solana",
+     "amount": 40039.0,
+     "value_usd": 2696420.3004327277,
+     "spot": 67.34484628568964,
+     "entry_usd": 6483925.95,
+     "avg_cost": 161.94025699942557,
+     "pct_of_supply": 0.007,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 2696420.3004327277,
+     "m_nav": null,
+     "pnl_usd": -3787505.6495672725,
+     "pnl_pct": -0.5841377089704846,
+     "breakeven_rally": 1.4046421653773509,
+     "buffer": 0.0,
+     "underwater": true,
+     "risk_score": 49,
+     "risk_tier": "Elevated",
+     "risk_parts": {
+      "cost_basis": 49.3,
+      "mnav": 0.0,
+      "opacity": 0.0
+     }
+    },
+    {
+     "id": "neptune-digital-assets",
+     "name": "Neptune Digital Assets",
+     "symbol": "NDA.V",
+     "country": "CA",
+     "website": "https://neptunedigitalassets.com/",
+     "coin": "solana",
+     "amount": 33312.0,
+     "value_usd": 2243391.5194688933,
+     "spot": 67.34484628568964,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.006,
+     "share_of_treasury": 9.44,
+     "total_treasury_usd": 23763501.309129983,
+     "m_nav": 1.63,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "exodus-movement",
+     "name": "Exodus Movement",
+     "symbol": "EXOD.US",
+     "country": "US",
+     "website": "https://www.exodus.com/",
+     "coin": "solana",
+     "amount": 20673.0,
+     "value_usd": 1392220.007264062,
+     "spot": 67.34484628568964,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.003,
+     "share_of_treasury": 3.712,
+     "total_treasury_usd": 37506138.65178568,
+     "m_nav": null,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "digitalx",
+     "name": "DigitalX",
+     "symbol": "DCC.AX",
+     "country": "AU",
+     "website": "https://www.digitalx.com/",
+     "coin": "solana",
+     "amount": 20423.0,
+     "value_usd": 1375729.5175982758,
+     "spot": 67.36177435236135,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.003,
+     "share_of_treasury": 8.578,
+     "total_treasury_usd": 16038053.683307834,
+     "m_nav": null,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "linekong-interactive-group-co-ltd",
+     "name": "Linekong Interactive Group Co., Ltd",
+     "symbol": "8267.HK",
+     "country": "CN",
+     "website": "https://new.linekong.com",
+     "coin": "solana",
+     "amount": 18205.0,
+     "value_usd": 1226321.1020847384,
+     "spot": 67.36177435236135,
+     "entry_usd": 3003825.0,
+     "avg_cost": 165.0,
+     "pct_of_supply": 0.003,
+     "share_of_treasury": 34.955,
+     "total_treasury_usd": 3508274.3701282684,
+     "m_nav": null,
+     "pnl_usd": -1777503.8979152616,
+     "pnl_pct": -0.5917468221069009,
+     "breakeven_rally": 1.4494604185588225,
+     "buffer": 0.0,
+     "underwater": true,
+     "risk_score": 50,
+     "risk_tier": "Elevated",
+     "risk_parts": {
+      "cost_basis": 49.7,
+      "mnav": 0.0,
+      "opacity": 0.0
+     }
+    },
+    {
+     "id": "the-brooker-group",
+     "name": "The Brooker Group",
+     "symbol": "BTC.BK",
+     "country": "TH",
+     "website": "https://www.brookergroup.com/",
+     "coin": "solana",
+     "amount": 14706.0,
+     "value_usd": 990622.253625826,
+     "spot": 67.36177435236135,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.002,
+     "share_of_treasury": 2.945,
+     "total_treasury_usd": 33640607.453935504,
+     "m_nav": 2.17,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "devvstream",
+     "name": "DevvStream",
+     "symbol": "DEVS",
+     "country": "CA",
+     "website": "https://www.devvstream.com/",
+     "coin": "solana",
+     "amount": 12127.64,
+     "value_usd": 816939.3491066715,
+     "spot": 67.36177435236135,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.002,
+     "share_of_treasury": 41.583,
+     "total_treasury_usd": 1964575.982485396,
+     "m_nav": null,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "lion-group-holding",
+     "name": "Lion Group Holding",
+     "symbol": "LGHL.US",
+     "country": "SG",
+     "website": "https://ir.liongrouphl.com/",
+     "coin": "solana",
+     "amount": 10820.0,
+     "value_usd": 728854.3984925498,
+     "spot": 67.36177435236135,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.002,
+     "share_of_treasury": 4.076,
+     "total_treasury_usd": 17882373.4732734,
+     "m_nav": 75.65,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "pioneer-ai-foundry-inc",
+     "name": "Pioneer AI Foundry Inc",
+     "symbol": "JPEG.NE",
+     "country": "CA",
+     "website": "https://www.p10neer.ai/",
+     "coin": "solana",
+     "amount": 1321.0700000000002,
+     "value_usd": 88989.61924367402,
+     "spot": 67.36177435236135,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.0,
+     "share_of_treasury": 25.522,
+     "total_treasury_usd": 348677.96626310743,
+     "m_nav": null,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    }
+   ],
+   "scenarios": [
+    {
+     "shock": -0.7,
+     "companies": 22,
+     "total_value_usd": 380821366.10949606,
+     "disclosed_cost_n": 8,
+     "underwater_n": 8,
+     "disclosed_entry_usd": 936027159.61,
+     "disclosed_value_usd": 110831496.44990869,
+     "unrealized_pnl_usd": -825195663.1600913,
+     "unrealized_pnl_pct": -0.8815937173275109,
+     "below_nav_n": 2,
+     "mnav_known_n": 9
+    },
+    {
+     "shock": -0.5,
+     "companies": 22,
+     "total_value_usd": 634702276.84916,
+     "disclosed_cost_n": 8,
+     "underwater_n": 8,
+     "disclosed_entry_usd": 936027159.61,
+     "disclosed_value_usd": 184719160.74984777,
+     "unrealized_pnl_usd": -751307998.8601522,
+     "unrealized_pnl_pct": -0.8026561955458517,
+     "below_nav_n": 2,
+     "mnav_known_n": 9
+    },
+    {
+     "shock": -0.3,
+     "companies": 22,
+     "total_value_usd": 888583187.5888239,
+     "disclosed_cost_n": 8,
+     "underwater_n": 8,
+     "disclosed_entry_usd": 936027159.61,
+     "disclosed_value_usd": 258606825.04978687,
+     "unrealized_pnl_usd": -677420334.5602131,
+     "unrealized_pnl_pct": -0.7237186737641923,
+     "below_nav_n": 2,
+     "mnav_known_n": 9
+    },
+    {
+     "shock": -0.1,
+     "companies": 22,
+     "total_value_usd": 1142464098.3284879,
+     "disclosed_cost_n": 8,
+     "underwater_n": 8,
+     "disclosed_entry_usd": 936027159.61,
+     "disclosed_value_usd": 332494489.34972596,
+     "unrealized_pnl_usd": -603532670.260274,
+     "unrealized_pnl_pct": -0.6447811519825329,
+     "below_nav_n": 2,
+     "mnav_known_n": 9
+    },
+    {
+     "shock": 0.0,
+     "companies": 22,
+     "total_value_usd": 1269404553.69832,
+     "disclosed_cost_n": 8,
+     "underwater_n": 8,
+     "disclosed_entry_usd": 936027159.61,
+     "disclosed_value_usd": 369438321.49969554,
+     "unrealized_pnl_usd": -566588838.1103045,
+     "unrealized_pnl_pct": -0.6053123910917033,
+     "below_nav_n": 2,
+     "mnav_known_n": 9
+    },
+    {
+     "shock": 0.25,
+     "companies": 22,
+     "total_value_usd": 1586755692.1229,
+     "disclosed_cost_n": 8,
+     "underwater_n": 8,
+     "disclosed_entry_usd": 936027159.61,
+     "disclosed_value_usd": 461797901.8746194,
+     "unrealized_pnl_usd": -474229257.7353806,
+     "unrealized_pnl_pct": -0.5066404888646291,
+     "below_nav_n": 2,
+     "mnav_known_n": 9
+    },
+    {
+     "shock": 0.5,
+     "companies": 22,
+     "total_value_usd": 1904106830.54748,
+     "disclosed_cost_n": 8,
+     "underwater_n": 8,
+     "disclosed_entry_usd": 936027159.61,
+     "disclosed_value_usd": 554157482.2495433,
+     "unrealized_pnl_usd": -381869677.3604567,
+     "unrealized_pnl_pct": -0.40796858663755486,
+     "below_nav_n": 2,
+     "mnav_known_n": 9
+    },
+    {
+     "shock": 1.0,
+     "companies": 22,
+     "total_value_usd": 2538809107.39664,
+     "disclosed_cost_n": 8,
+     "underwater_n": 5,
+     "disclosed_entry_usd": 936027159.61,
+     "disclosed_value_usd": 738876642.9993911,
+     "unrealized_pnl_usd": -197150516.61060894,
+     "unrealized_pnl_pct": -0.21062478218340652,
+     "below_nav_n": 2,
+     "mnav_known_n": 9
+    },
+    {
+     "shock": 2.0,
+     "companies": 22,
+     "total_value_usd": 3808213661.09496,
+     "disclosed_cost_n": 8,
+     "underwater_n": 1,
+     "disclosed_entry_usd": 936027159.61,
+     "disclosed_value_usd": 1108314964.4990866,
+     "unrealized_pnl_usd": 172287804.8890866,
+     "unrealized_pnl_pct": 0.18406282672489027,
+     "below_nav_n": 2,
+     "mnav_known_n": 9
+    }
+   ]
+  },
+  "ethereum": {
+   "label": "ETH",
+   "spot": 1581.6223008220875,
+   "total_holdings_all_companies": 8140954.229976,
+   "total_value_usd_all_companies": 12875914760.101948,
+   "companies_listed_by_coingecko": 35,
+   "companies_analysed": 15,
+   "weighted_avg_cost": 2709.9913079375156,
+   "records": [
+    {
+     "id": "bitmine",
+     "name": "BitMine Immersion",
+     "symbol": "BMNR.US",
+     "country": "US",
+     "website": "https://www.bitminetech.io/",
+     "coin": "ethereum",
+     "amount": 6093204.0,
+     "value_usd": 9609372245.716717,
+     "spot": 1577.0639298662438,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 4.983,
+     "share_of_treasury": 99.894,
+     "total_treasury_usd": 9619594570.31112,
+     "m_nav": 0.82,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 31,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 10.8,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "sharplink",
+     "name": "SharpLink",
+     "symbol": "SBET.US",
+     "country": "US",
+     "website": "https://www.sharplink.com/",
+     "coin": "ethereum",
+     "amount": 888938.0,
+     "value_usd": 1401912055.687439,
+     "spot": 1577.0639298662438,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.727,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 1401912055.687439,
+     "m_nav": null,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "the-ether-machine",
+     "name": "The Ether Machine",
+     "symbol": "ETHM.US",
+     "country": "US",
+     "website": "https://ethermachine.com/",
+     "coin": "ethereum",
+     "amount": 496712.0,
+     "value_usd": 784156285.4582375,
+     "spot": 1578.6940630752579,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.406,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 784156285.4582375,
+     "m_nav": null,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "coinbase-global",
+     "name": "Coinbase Global",
+     "symbol": "COIN.US",
+     "country": "US",
+     "website": "https://www.coinbase.com/en-gb",
+     "coin": "ethereum",
+     "amount": 152649.0,
+     "value_usd": 240716834.83343914,
+     "spot": 1576.9303096216754,
+     "entry_usd": 346292000.0,
+     "avg_cost": 2268.550727485932,
+     "pct_of_supply": 0.125,
+     "share_of_treasury": 20.622,
+     "total_treasury_usd": 1167268516.2808619,
+     "m_nav": 20.54,
+     "pnl_usd": -105575165.16656086,
+     "pnl_pct": -0.30487324329340815,
+     "breakeven_rally": 0.4385865460536329,
+     "buffer": 0.0,
+     "underwater": true,
+     "risk_score": 38,
+     "risk_tier": "Elevated",
+     "risk_parts": {
+      "cost_basis": 37.7,
+      "mnav": 0.0,
+      "opacity": 0.0
+     }
+    },
+    {
+     "id": "bit-digital",
+     "name": "Bit Digital",
+     "symbol": "BTBT.US",
+     "country": "US",
+     "website": "https://bit-digital.com/",
+     "coin": "ethereum",
+     "amount": 128636.75,
+     "value_usd": 203078073.51829618,
+     "spot": 1578.6940630752579,
+     "entry_usd": 450300476.0,
+     "avg_cost": 3500.558557332955,
+     "pct_of_supply": 0.105,
+     "share_of_treasury": 99.898,
+     "total_treasury_usd": 203284961.34531927,
+     "m_nav": null,
+     "pnl_usd": -247222402.48170382,
+     "pnl_pct": -0.5490165248719475,
+     "breakeven_rally": 1.2173761460241077,
+     "buffer": 0.0,
+     "underwater": true,
+     "risk_score": 48,
+     "risk_tier": "Elevated",
+     "risk_parts": {
+      "cost_basis": 47.9,
+      "mnav": 0.0,
+      "opacity": 0.0
+     }
+    },
+    {
+     "id": "galaxy-digital-holdings-ltd",
+     "name": "Galaxy Digital Holdings Ltd",
+     "symbol": "GLXY.US",
+     "country": "US",
+     "website": "https://www.galaxy.com/",
+     "coin": "ethereum",
+     "amount": 97764.0,
+     "value_usd": 154185241.20890856,
+     "spot": 1577.1167424502737,
+     "entry_usd": 158183000.0,
+     "avg_cost": 1618.0086739495111,
+     "pct_of_supply": 0.08,
+     "share_of_treasury": 11.239,
+     "total_treasury_usd": 1371861338.0807705,
+     "m_nav": 5.66,
+     "pnl_usd": -3997758.791091442,
+     "pnl_pct": -0.02527299893851709,
+     "breakeven_rally": 0.0259282844437414,
+     "buffer": 0.0,
+     "underwater": true,
+     "risk_score": 26,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 26.1,
+      "mnav": 0.0,
+      "opacity": 0.0
+     }
+    },
+    {
+     "id": "btcs",
+     "name": "BTCS",
+     "symbol": "BTCS.US",
+     "country": "US",
+     "website": "https://btcs.com/",
+     "coin": "ethereum",
+     "amount": 70787.0,
+     "value_usd": 111751016.64290828,
+     "spot": 1578.6940630752579,
+     "entry_usd": 215218888.0,
+     "avg_cost": 3040.373062850523,
+     "pct_of_supply": 0.058,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 111751016.64290828,
+     "m_nav": 0.4,
+     "pnl_usd": -103467871.35709172,
+     "pnl_pct": -0.480756462960127,
+     "breakeven_rally": 0.9258785688519977,
+     "buffer": 0.0,
+     "underwater": true,
+     "risk_score": 75,
+     "risk_tier": "Critical",
+     "risk_parts": {
+      "cost_basis": 45.0,
+      "mnav": 30.0,
+      "opacity": 0.0
+     }
+    },
+    {
+     "id": "ethzilla",
+     "name": "Forum Markets (formerly ETHZilla)",
+     "symbol": "FRMM.US",
+     "country": "US",
+     "website": "https://www.forum-markets.com/",
+     "coin": "ethereum",
+     "amount": 69802.0,
+     "value_usd": 110196002.99077915,
+     "spot": 1578.6940630752579,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.057,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 110196002.99077915,
+     "m_nav": 0.28,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 50,
+     "risk_tier": "Elevated",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 30.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "fundamental-global",
+     "name": "FG Nexus",
+     "symbol": "FGNX.US",
+     "country": "US",
+     "website": "https://www.fgnexus.io",
+     "coin": "ethereum",
+     "amount": 40093.0,
+     "value_usd": 63294581.070876315,
+     "spot": 1578.6940630752579,
+     "entry_usd": 157711000.0,
+     "avg_cost": 3933.629311849949,
+     "pct_of_supply": 0.033,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 63294581.070876315,
+     "m_nav": 0.43,
+     "pnl_usd": -94416418.92912368,
+     "pnl_pct": -0.5986673024020118,
+     "breakeven_rally": 1.491698299154514,
+     "buffer": 0.0,
+     "underwater": true,
+     "risk_score": 80,
+     "risk_tier": "Critical",
+     "risk_parts": {
+      "cost_basis": 49.9,
+      "mnav": 30.0,
+      "opacity": 0.0
+     }
+    },
+    {
+     "id": "yueda-digital-holding",
+     "name": "Yueda Digital Holding",
+     "symbol": "YDKG.US",
+     "country": "KY",
+     "website": "http://www.airnetgroup.cn/",
+     "coin": "ethereum",
+     "amount": 19928.91,
+     "value_usd": 31430217.619784683,
+     "spot": 1577.1167424502737,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.016,
+     "share_of_treasury": 25.304,
+     "total_treasury_usd": 124211096.00168614,
+     "m_nav": null,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "parataxis-ethereum-inc",
+     "name": "Parataxis Ethereum, Inc.",
+     "symbol": "290560.KQ",
+     "country": "KR",
+     "website": "https://parataxiseth.co.kr",
+     "coin": "ethereum",
+     "amount": 11729.0,
+     "value_usd": 18518983.250244472,
+     "spot": 1578.9055546290795,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.01,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 18518983.250244472,
+     "m_nav": null,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "bullish",
+     "name": "Bullish",
+     "symbol": "BLSH.US",
+     "country": "US",
+     "website": "https://bullish.com/",
+     "coin": "ethereum",
+     "amount": 11600.0,
+     "value_usd": 18315304.43369732,
+     "spot": 1578.9055546290795,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.009,
+     "share_of_treasury": 1.465,
+     "total_treasury_usd": 1250248418.4399493,
+     "m_nav": 2.57,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "eightco-holdings",
+     "name": "Eightco Holdings",
+     "symbol": "ORBS.US",
+     "country": "US",
+     "website": "https://www.8co.holdings/",
+     "coin": "ethereum",
+     "amount": 11068.0,
+     "value_usd": 17475326.678634647,
+     "spot": 1578.905554629079,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.009,
+     "share_of_treasury": 21.406,
+     "total_treasury_usd": 81638876.1931801,
+     "m_nav": null,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "intchains",
+     "name": "Intchains",
+     "symbol": "ICG.US",
+     "country": "CN",
+     "website": "https://intchains.com/eth-holding/",
+     "coin": "ethereum",
+     "amount": 8816.0,
+     "value_usd": 13919631.369609963,
+     "spot": 1578.9055546290792,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.007,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 13919631.369609963,
+     "m_nav": null,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "kr1-plc",
+     "name": "KR1 plc",
+     "symbol": "KR1.L",
+     "country": "GB",
+     "website": "https://www.KR1.io/",
+     "coin": "ethereum",
+     "amount": 6219.0,
+     "value_usd": 9819213.644238243,
+     "spot": 1578.905554629079,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.005,
+     "share_of_treasury": 83.392,
+     "total_treasury_usd": 11774811.51146733,
+     "m_nav": null,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    }
+   ],
+   "scenarios": [
+    {
+     "shock": -0.7,
+     "companies": 15,
+     "total_value_usd": 3836442304.2371435,
+     "disclosed_cost_n": 5,
+     "underwater_n": 5,
+     "disclosed_entry_usd": 1327705364.0,
+     "disclosed_value_usd": 231907724.18232858,
+     "unrealized_pnl_usd": -1095797639.8176713,
+     "unrealized_pnl_pct": -0.8253319369866396,
+     "below_nav_n": 4,
+     "mnav_known_n": 7
+    },
+    {
+     "shock": -0.5,
+     "companies": 15,
+     "total_value_usd": 6394070507.061905,
+     "disclosed_cost_n": 5,
+     "underwater_n": 5,
+     "disclosed_entry_usd": 1327705364.0,
+     "disclosed_value_usd": 386512873.63721424,
+     "unrealized_pnl_usd": -941192490.3627858,
+     "unrealized_pnl_pct": -0.7088865616443993,
+     "below_nav_n": 4,
+     "mnav_known_n": 7
+    },
+    {
+     "shock": -0.3,
+     "companies": 15,
+     "total_value_usd": 8951698709.886667,
+     "disclosed_cost_n": 5,
+     "underwater_n": 5,
+     "disclosed_entry_usd": 1327705364.0,
+     "disclosed_value_usd": 541118023.0920999,
+     "unrealized_pnl_usd": -786587340.9079001,
+     "unrealized_pnl_pct": -0.5924411863021593,
+     "below_nav_n": 4,
+     "mnav_known_n": 7
+    },
+    {
+     "shock": -0.1,
+     "companies": 15,
+     "total_value_usd": 11509326912.71143,
+     "disclosed_cost_n": 5,
+     "underwater_n": 5,
+     "disclosed_entry_usd": 1327705364.0,
+     "disclosed_value_usd": 695723172.5469856,
+     "unrealized_pnl_usd": -631982191.4530144,
+     "unrealized_pnl_pct": -0.47599581095991894,
+     "below_nav_n": 4,
+     "mnav_known_n": 7
+    },
+    {
+     "shock": 0.0,
+     "companies": 15,
+     "total_value_usd": 12788141014.12381,
+     "disclosed_cost_n": 5,
+     "underwater_n": 5,
+     "disclosed_entry_usd": 1327705364.0,
+     "disclosed_value_usd": 773025747.2744285,
+     "unrealized_pnl_usd": -554679616.7255715,
+     "unrealized_pnl_pct": -0.4177731232887988,
+     "below_nav_n": 4,
+     "mnav_known_n": 7
+    },
+    {
+     "shock": 0.25,
+     "companies": 15,
+     "total_value_usd": 15985176267.654764,
+     "disclosed_cost_n": 5,
+     "underwater_n": 4,
+     "disclosed_entry_usd": 1327705364.0,
+     "disclosed_value_usd": 966282184.0930357,
+     "unrealized_pnl_usd": -361423179.9069643,
+     "unrealized_pnl_pct": -0.27221640411099846,
+     "below_nav_n": 4,
+     "mnav_known_n": 7
+    },
+    {
+     "shock": 0.5,
+     "companies": 15,
+     "total_value_usd": 19182211521.185715,
+     "disclosed_cost_n": 5,
+     "underwater_n": 3,
+     "disclosed_entry_usd": 1327705364.0,
+     "disclosed_value_usd": 1159538620.9116428,
+     "unrealized_pnl_usd": -168166743.0883572,
+     "unrealized_pnl_pct": -0.12665968493319824,
+     "below_nav_n": 4,
+     "mnav_known_n": 7
+    },
+    {
+     "shock": 1.0,
+     "companies": 15,
+     "total_value_usd": 25576282028.24762,
+     "disclosed_cost_n": 5,
+     "underwater_n": 2,
+     "disclosed_entry_usd": 1327705364.0,
+     "disclosed_value_usd": 1546051494.548857,
+     "unrealized_pnl_usd": 218346130.54885697,
+     "unrealized_pnl_pct": 0.16445375342240243,
+     "below_nav_n": 4,
+     "mnav_known_n": 7
+    },
+    {
+     "shock": 2.0,
+     "companies": 15,
+     "total_value_usd": 38364423042.37143,
+     "disclosed_cost_n": 5,
+     "underwater_n": 0,
+     "disclosed_entry_usd": 1327705364.0,
+     "disclosed_value_usd": 2319077241.8232856,
+     "unrealized_pnl_usd": 991371877.8232856,
+     "unrealized_pnl_pct": 0.7466806301336035,
+     "below_nav_n": 4,
+     "mnav_known_n": 7
+    }
+   ]
+  },
+  "bitcoin": {
+   "label": "BTC",
+   "spot": 51983.74335175496,
+   "total_holdings_all_companies": 1282958.2192943657,
+   "total_value_usd_all_companies": 66692970802.82287,
+   "companies_listed_by_coingecko": 181,
+   "companies_analysed": 15,
+   "weighted_avg_cost": 75337.4685458448,
+   "records": [
+    {
+     "id": "strategy",
+     "name": "Strategy",
+     "symbol": "MSTR.US",
+     "country": "US",
+     "website": "https://www.strategy.com/",
+     "coin": "bitcoin",
+     "amount": 852500.0,
+     "value_usd": 44127015953.375206,
+     "spot": 51761.89554648118,
+     "entry_usd": 64299007680.0,
+     "avg_cost": 75424.05592961877,
+     "pct_of_supply": 4.06,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 44127015953.375206,
+     "m_nav": 0.86,
+     "pnl_usd": -20171991726.624794,
+     "pnl_pct": -0.31372166467973706,
+     "breakeven_rally": 0.45713473460200915,
+     "buffer": 0.0,
+     "underwater": true,
+     "risk_score": 46,
+     "risk_tier": "Elevated",
+     "risk_parts": {
+      "cost_basis": 38.1,
+      "mnav": 8.4,
+      "opacity": 0.0
+     }
+    },
+    {
+     "id": "metaplanet",
+     "name": "Metaplanet",
+     "symbol": "3350.T",
+     "country": "JP",
+     "website": "https://metaplanet.jp/en",
+     "coin": "bitcoin",
+     "amount": 44000.0,
+     "value_usd": 2276371726.51698,
+     "spot": 51735.72105720409,
+     "entry_usd": 3896249023.48,
+     "avg_cost": 88551.11417,
+     "pct_of_supply": 0.21,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 2276371726.51698,
+     "m_nav": 0.68,
+     "pnl_usd": -1619877296.9630198,
+     "pnl_pct": -0.41575301968666245,
+     "breakeven_rally": 0.7116049097313091,
+     "buffer": 0.0,
+     "underwater": true,
+     "risk_score": 62,
+     "risk_tier": "High",
+     "risk_parts": {
+      "cost_basis": 42.3,
+      "mnav": 19.2,
+      "opacity": 0.0
+     }
+    },
+    {
+     "id": "xxi",
+     "name": "Twenty One Capital",
+     "symbol": "XXI.US",
+     "country": "US",
+     "website": "https://xxi.money/",
+     "coin": "bitcoin",
+     "amount": 43514.0,
+     "value_usd": 2251228166.083179,
+     "spot": 51735.72105720409,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.207,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 2251228166.083179,
+     "m_nav": 0.93,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 24,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 4.2,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "strive",
+     "name": "Strive",
+     "symbol": "ASST.US",
+     "country": "US",
+     "website": "https://strive.com/",
+     "coin": "bitcoin",
+     "amount": 43452.0,
+     "value_usd": 2248020551.377632,
+     "spot": 51735.72105720409,
+     "entry_usd": 3810255144.0,
+     "avg_cost": 87688.83236674951,
+     "pct_of_supply": 0.207,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 2248020551.377632,
+     "m_nav": null,
+     "pnl_usd": -1562234592.6223679,
+     "pnl_pct": -0.41000786917968335,
+     "breakeven_rally": 0.6949378606280974,
+     "buffer": 0.0,
+     "underwater": true,
+     "risk_score": 42,
+     "risk_tier": "Elevated",
+     "risk_parts": {
+      "cost_basis": 42.1,
+      "mnav": 0.0,
+      "opacity": 0.0
+     }
+    },
+    {
+     "id": "bitcoin-standard-treasury-company",
+     "name": "Bitcoin Standard Treasury Company",
+     "symbol": "CEPO.US",
+     "country": "US",
+     "website": "",
+     "coin": "bitcoin",
+     "amount": 30021.0,
+     "value_usd": 1553158081.858324,
+     "spot": 51735.72105720409,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.143,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 1553158081.858324,
+     "m_nav": 0.18,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 50,
+     "risk_tier": "Elevated",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 30.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "bullish",
+     "name": "Bullish",
+     "symbol": "BLSH.US",
+     "country": "US",
+     "website": "https://bullish.com/",
+     "coin": "bitcoin",
+     "amount": 23800.0,
+     "value_usd": 1231933114.006252,
+     "spot": 51761.89554648118,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.113,
+     "share_of_treasury": 98.535,
+     "total_treasury_usd": 1250248418.4399493,
+     "m_nav": 2.57,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "galaxy-digital-holdings-ltd",
+     "name": "Galaxy Digital Holdings Ltd",
+     "symbol": "GLXY.US",
+     "country": "US",
+     "website": "https://www.galaxy.com/",
+     "coin": "bitcoin",
+     "amount": 21084.0,
+     "value_usd": 1088082274.8012245,
+     "spot": 51607.01360279001,
+     "entry_usd": 1307858000.0,
+     "avg_cost": 62030.82906469361,
+     "pct_of_supply": 0.1,
+     "share_of_treasury": 79.314,
+     "total_treasury_usd": 1371861338.0807705,
+     "m_nav": 5.66,
+     "pnl_usd": -219775725.19877553,
+     "pnl_pct": -0.16804249788491987,
+     "breakeven_rally": 0.20198447331469027,
+     "buffer": 0.0,
+     "underwater": true,
+     "risk_score": 32,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 32.0,
+      "mnav": 0.0,
+      "opacity": 0.0
+     }
+    },
+    {
+     "id": "mara-holdings",
+     "name": "MARA Holdings",
+     "symbol": "MARA.US",
+     "country": "US",
+     "website": "https://ir.mara.com/",
+     "coin": "bitcoin",
+     "amount": 20415.0,
+     "value_usd": 1056176775.1700635,
+     "spot": 51735.330647566174,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.097,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 1056176775.1700635,
+     "m_nav": 4.77,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "spacex",
+     "name": "Space Exploration Technologies Corp.",
+     "symbol": "SPCX",
+     "country": "US",
+     "website": "https://www.spacex.com/",
+     "coin": "bitcoin",
+     "amount": 18712.0,
+     "value_usd": 968071507.0772582,
+     "spot": 51735.330647566174,
+     "entry_usd": 661000000.0,
+     "avg_cost": 35324.92518170158,
+     "pct_of_supply": 0.089,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 968071507.0772582,
+     "m_nav": null,
+     "pnl_usd": 307071507.0772582,
+     "pnl_pct": 0.46455598650114704,
+     "breakeven_rally": 0.0,
+     "buffer": 0.31719919947272235,
+     "underwater": false,
+     "risk_score": 0,
+     "risk_tier": "Low",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 0.0
+     }
+    },
+    {
+     "id": "coinbase-global",
+     "name": "Coinbase Global",
+     "symbol": "COIN.US",
+     "country": "US",
+     "website": "https://www.coinbase.com/en-gb",
+     "coin": "bitcoin",
+     "amount": 17954.0,
+     "value_usd": 926551681.4474226,
+     "spot": 51606.97791285633,
+     "entry_usd": 1258890000.0,
+     "avg_cost": 70117.52255764732,
+     "pct_of_supply": 0.085,
+     "share_of_treasury": 79.378,
+     "total_treasury_usd": 1167268516.2808619,
+     "m_nav": 20.54,
+     "pnl_usd": -332338318.5525774,
+     "pnl_pct": -0.26399313566123916,
+     "breakeven_rally": 0.358682980352927,
+     "buffer": 0.0,
+     "underwater": true,
+     "risk_score": 36,
+     "risk_tier": "Elevated",
+     "risk_parts": {
+      "cost_basis": 36.0,
+      "mnav": 0.0,
+      "opacity": 0.0
+     }
+    },
+    {
+     "id": "hut-8-mining-corp",
+     "name": "Hut 8 Mining Corp",
+     "symbol": "HUT.US",
+     "country": "US",
+     "website": "https://www.hut8.com/",
+     "coin": "bitcoin",
+     "amount": 13696.0,
+     "value_usd": 708303116.1484671,
+     "spot": 51716.05696177475,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.065,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 708303116.1484671,
+     "m_nav": 9.04,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "cleanspark",
+     "name": "CleanSpark",
+     "symbol": "CLSK.US",
+     "country": "US",
+     "website": "https://www.cleanspark.com/",
+     "coin": "bitcoin",
+     "amount": 13470.0,
+     "value_usd": 695146473.2295814,
+     "spot": 51607.01360279,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.064,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 695146473.2295814,
+     "m_nav": 3.21,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    },
+    {
+     "id": "tesla",
+     "name": "Tesla",
+     "symbol": "TSLA.US",
+     "country": "US",
+     "website": "https://www.tesla.com/",
+     "coin": "bitcoin",
+     "amount": 11509.0,
+     "value_usd": 595200099.5730658,
+     "spot": 51716.05696177476,
+     "entry_usd": 386000000.0,
+     "avg_cost": 33538.96950212877,
+     "pct_of_supply": 0.055,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 595200099.5730658,
+     "m_nav": 2812.66,
+     "pnl_usd": 209200099.57306576,
+     "pnl_pct": 0.5419691698784086,
+     "breakeven_rally": 0.0,
+     "buffer": 0.3514786031170425,
+     "underwater": false,
+     "risk_score": 0,
+     "risk_tier": "Low",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 0.0
+     }
+    },
+    {
+     "id": "trump-media-technology-group-corp",
+     "name": "Trump Media & Technology Group Corp.",
+     "symbol": "DJT.US",
+     "country": "US",
+     "website": "https://tmtgcorp.com",
+     "coin": "bitcoin",
+     "amount": 9542.16,
+     "value_usd": 493482890.09836864,
+     "spot": 51716.05696177476,
+     "entry_usd": 1131024300.0,
+     "avg_cost": 118529.1694962147,
+     "pct_of_supply": 0.045,
+     "share_of_treasury": 94.939,
+     "total_treasury_usd": 519789819.0147559,
+     "m_nav": 3.79,
+     "pnl_usd": -637541409.9016314,
+     "pnl_pct": -0.5636849799793262,
+     "breakeven_rally": 1.2919220153196127,
+     "buffer": 0.0,
+     "underwater": true,
+     "risk_score": 48,
+     "risk_tier": "Elevated",
+     "risk_parts": {
+      "cost_basis": 48.5,
+      "mnav": 0.0,
+      "opacity": 0.0
+     }
+    },
+    {
+     "id": "block",
+     "name": "Block",
+     "symbol": "XYZ.US",
+     "country": "US",
+     "website": "https://block.xyz/",
+     "coin": "bitcoin",
+     "amount": 9237.0,
+     "value_usd": 477551066.7127856,
+     "spot": 51699.80152785381,
+     "entry_usd": null,
+     "avg_cost": null,
+     "pct_of_supply": 0.044,
+     "share_of_treasury": 100.0,
+     "total_treasury_usd": 477551066.7127856,
+     "m_nav": 85.91,
+     "pnl_usd": null,
+     "pnl_pct": null,
+     "breakeven_rally": null,
+     "buffer": null,
+     "underwater": null,
+     "risk_score": 20,
+     "risk_tier": "Moderate",
+     "risk_parts": {
+      "cost_basis": 0.0,
+      "mnav": 0.0,
+      "opacity": 20.0
+     }
+    }
+   ],
+   "scenarios": [
+    {
+     "shock": -0.7,
+     "companies": 15,
+     "total_value_usd": 18208888043.242744,
+     "disclosed_cost_n": 8,
+     "underwater_n": 8,
+     "disclosed_entry_usd": 76750284147.48,
+     "disclosed_value_usd": 15816839005.28015,
+     "unrealized_pnl_usd": -60933445142.199844,
+     "unrealized_pnl_pct": -0.7939181700632247,
+     "below_nav_n": 4,
+     "mnav_known_n": 13
+    },
+    {
+     "shock": -0.5,
+     "companies": 15,
+     "total_value_usd": 30348146738.737904,
+     "disclosed_cost_n": 8,
+     "underwater_n": 8,
+     "disclosed_entry_usd": 76750284147.48,
+     "disclosed_value_usd": 26361398342.13358,
+     "unrealized_pnl_usd": -50388885805.34642,
+     "unrealized_pnl_pct": -0.6565302834387079,
+     "below_nav_n": 4,
+     "mnav_known_n": 13
+    },
+    {
+     "shock": -0.3,
+     "companies": 15,
+     "total_value_usd": 42487405434.23306,
+     "disclosed_cost_n": 8,
+     "underwater_n": 6,
+     "disclosed_entry_usd": 76750284147.48,
+     "disclosed_value_usd": 36905957678.98701,
+     "unrealized_pnl_usd": -39844326468.49299,
+     "unrealized_pnl_pct": -0.5191423968141913,
+     "below_nav_n": 4,
+     "mnav_known_n": 13
+    },
+    {
+     "shock": -0.1,
+     "companies": 15,
+     "total_value_usd": 54626664129.72823,
+     "disclosed_cost_n": 8,
+     "underwater_n": 6,
+     "disclosed_entry_usd": 76750284147.48,
+     "disclosed_value_usd": 47450517015.84045,
+     "unrealized_pnl_usd": -29299767131.63955,
+     "unrealized_pnl_pct": -0.3817545101896743,
+     "below_nav_n": 4,
+     "mnav_known_n": 13
+    },
+    {
+     "shock": 0.0,
+     "companies": 15,
+     "total_value_usd": 60696293477.47581,
+     "disclosed_cost_n": 8,
+     "underwater_n": 6,
+     "disclosed_entry_usd": 76750284147.48,
+     "disclosed_value_usd": 52722796684.26716,
+     "unrealized_pnl_usd": -24027487463.212837,
+     "unrealized_pnl_pct": -0.3130605668774159,
+     "below_nav_n": 4,
+     "mnav_known_n": 13
+    },
+    {
+     "shock": 0.25,
+     "companies": 15,
+     "total_value_usd": 75870366846.84477,
+     "disclosed_cost_n": 8,
+     "underwater_n": 5,
+     "disclosed_entry_usd": 76750284147.48,
+     "disclosed_value_usd": 65903495855.33395,
+     "unrealized_pnl_usd": -10846788292.14605,
+     "unrealized_pnl_pct": -0.14132570859676996,
+     "below_nav_n": 4,
+     "mnav_known_n": 13
+    },
+    {
+     "shock": 0.5,
+     "companies": 15,
+     "total_value_usd": 91044440216.21371,
+     "disclosed_cost_n": 8,
+     "underwater_n": 3,
+     "disclosed_entry_usd": 76750284147.48,
+     "disclosed_value_usd": 79084195026.40073,
+     "unrealized_pnl_usd": 2333910878.9207306,
+     "unrealized_pnl_pct": 0.03040914968387587,
+     "below_nav_n": 4,
+     "mnav_known_n": 13
+    },
+    {
+     "shock": 1.0,
+     "companies": 15,
+     "total_value_usd": 121392586954.95161,
+     "disclosed_cost_n": 8,
+     "underwater_n": 1,
+     "disclosed_entry_usd": 76750284147.48,
+     "disclosed_value_usd": 105445593368.53432,
+     "unrealized_pnl_usd": 28695309221.05432,
+     "unrealized_pnl_pct": 0.3738788662451682,
+     "below_nav_n": 4,
+     "mnav_known_n": 13
+    },
+    {
+     "shock": 2.0,
+     "companies": 15,
+     "total_value_usd": 182088880432.42743,
+     "disclosed_cost_n": 8,
+     "underwater_n": 0,
+     "disclosed_entry_usd": 76750284147.48,
+     "disclosed_value_usd": 158168390052.80145,
+     "unrealized_pnl_usd": 81418105905.32146,
+     "unrealized_pnl_pct": 1.0608182993677517,
+     "below_nav_n": 4,
+     "mnav_known_n": 13
+    }
+   ]
+  }
+ },
+ "onchain": {
+  "rpc": "https://api.mainnet-beta.solana.com",
+  "slot": 477085513,
+  "total_supply_sol": 638650024.1073862,
+  "circulating_supply_sol": 592946049.6542733,
+  "non_circulating_sol": 45703974.45311286,
+  "epoch": 1104,
+  "epoch_slot_index": 157548,
+  "slots_in_epoch": 432000,
+  "treasury_held_sol": 18822495.38,
+  "treasury_pct_of_circulating": 0.031744026949795445,
+  "dex_price_usd": 67.27949752775952,
+  "cg_spot_usd": 67.49323976244547,
+  "dex_vs_cg_bps": -31.66868792167321
+ },
+ "sol_history": [
+  [
+   1788566400000,
+   101.9291
+  ],
+  [
+   1788652800000,
+   103.1664
+  ],
+  [
+   1788739200000,
+   106.4901
+  ],
+  [
+   1788825600000,
+   103.7724
+  ],
+  [
+   1788912000000,
+   103.3601
+  ],
+  [
+   1788998400000,
+   101.5683
+  ],
+  [
+   1789084800000,
+   98.6313
+  ],
+  [
+   1789171200000,
+   102.3944
+  ],
+  [
+   1789257600000,
+   101.7524
+  ],
+  [
+   1789344000000,
+   99.326
+  ],
+  [
+   1789430400000,
+   102.5137
+  ],
+  [
+   1789516800000,
+   96.8735
+  ],
+  [
+   1789603200000,
+   98.5424
+  ],
+  [
+   1789689600000,
+   101.5691
+  ],
+  [
+   1789776000000,
+   112.7021
+  ],
+  [
+   1789862400000,
+   111.0153
+  ],
+  [
+   1789948800000,
+   111.1541
+  ],
+  [
+   1790035200000,
+   118.8722
+  ],
+  [
+   1790121600000,
+   118.5071
+  ],
+  [
+   1790208000000,
+   114.9854
+  ],
+  [
+   1790294400000,
+   117.0095
+  ],
+  [
+   1790380800000,
+   122.081
+  ],
+  [
+   1790467200000,
+   121.3788
+  ],
+  [
+   1790553600000,
+   121.9555
+  ],
+  [
+   1790640000000,
+   118.8202
+  ],
+  [
+   1790726400000,
+   119.0932
+  ],
+  [
+   1790812800000,
+   118.04
+  ],
+  [
+   1790899200000,
+   118.3818
+  ],
+  [
+   1790985600000,
+   118.5893
+  ],
+  [
+   1791072000000,
+   119.6016
+  ],
+  [
+   1791158400000,
+   121.516
+  ],
+  [
+   1791244800000,
+   120.7634
+  ],
+  [
+   1791331200000,
+   120.6806
+  ],
+  [
+   1791417600000,
+   116.2261
+  ],
+  [
+   1791504000000,
+   109.5077
+  ],
+  [
+   1791590400000,
+   109.0743
+  ],
+  [
+   1791676800000,
+   109.9998
+  ],
+  [
+   1791763200000,
+   111.2523
+  ],
+  [
+   1791849600000,
+   105.6365
+  ],
+  [
+   1791936000000,
+   106.7489
+  ],
+  [
+   1792022400000,
+   104.1938
+  ],
+  [
+   1792108800000,
+   105.3442
+  ],
+  [
+   1792195200000,
+   104.3166
+  ],
+  [
+   1792281600000,
+   103.3616
+  ],
+  [
+   1792368000000,
+   103.9996
+  ],
+  [
+   1792454400000,
+   104.9774
+  ],
+  [
+   1792540800000,
+   106.3859
+  ],
+  [
+   1792627200000,
+   106.9383
+  ],
+  [
+   1792713600000,
+   103.5398
+  ],
+  [
+   1792800000000,
+   102.7372
+  ],
+  [
+   1792886400000,
+   102.2658
+  ],
+  [
+   1792972800000,
+   101.2414
+  ],
+  [
+   1793059200000,
+   100.7546
+  ],
+  [
+   1793145600000,
+   101.1992
+  ],
+  [
+   1793232000000,
+   102.3169
+  ],
+  [
+   1793318400000,
+   95.4749
+  ],
+  [
+   1793404800000,
+   96.2533
+  ],
+  [
+   1793491200000,
+   95.4156
+  ],
+  [
+   1793577600000,
+   94.4785
+  ],
+  [
+   1793664000000,
+   91.8441
+  ],
+  [
+   1793750400000,
+   92.7818
+  ],
+  [
+   1793836800000,
+   95.5135
+  ],
+  [
+   1793923200000,
+   89.2317
+  ],
+  [
+   1794009600000,
+   90.0601
+  ],
+  [
+   1794096000000,
+   89.7018
+  ],
+  [
+   1794182400000,
+   86.4133
+  ],
+  [
+   1794268800000,
+   86.6039
+  ],
+  [
+   1794355200000,
+   83.2723
+  ],
+  [
+   1794441600000,
+   83.2429
+  ],
+  [
+   1794528000000,
+   81.6391
+  ],
+  [
+   1794614400000,
+   78.2566
+  ],
+  [
+   1794700800000,
+   70.2406
+  ],
+  [
+   1794787200000,
+   72.7094
+  ],
+  [
+   1794873600000,
+   71.5188
+  ],
+  [
+   1794960000000,
+   75.1246
+  ],
+  [
+   1795046400000,
+   73.5572
+  ],
+  [
+   1795132800000,
+   73.0684
+  ],
+  [
+   1795219200000,
+   68.7571
+  ],
+  [
+   1795305600000,
+   70.2034
+  ],
+  [
+   1795392000000,
+   70.6067
+  ],
+  [
+   1795478400000,
+   71.9943
+  ],
+  [
+   1795564800000,
+   69.6167
+  ],
+  [
+   1795651200000,
+   70.3804
+  ],
+  [
+   1795737600000,
+   70.9708
+  ],
+  [
+   1795824000000,
+   71.5854
+  ],
+  [
+   1795910400000,
+   70.4584
+  ],
+  [
+   1795996800000,
+   71.324
+  ],
+  [
+   1796083200000,
+   72.4762
+  ],
+  [
+   1796169600000,
+   72.4123
+  ],
+  [
+   1796256000000,
+   70.4565
+  ],
+  [
+   1796325210000,
+   67.425
+  ]
+ ]
+}
