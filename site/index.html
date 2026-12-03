@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TreasuryWatch — which Solana treasury companies are underwater?</title>
+<meta name="description" content="Live risk monitor for public companies holding SOL, ETH and BTC: cost basis vs spot, mNAV, breakeven prices, and price-shock stress tests. Powered by CoinGecko API and Solana RPC.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">Treasury<b>Watch</b></div>
+    <h1>Which public companies are underwater on their crypto treasuries?</h1>
+    <p class="sub">Cost basis vs spot, mNAV and breakeven prices for every company CoinGecko tracks holding <b>SOL</b> (plus ETH &amp; BTC for context) — with a price-shock stress test you can drag.</p>
+    <nav id="tabs" role="tablist" aria-label="Asset"></nav>
+    <p class="meta" id="meta"></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="kpis" class="kpis" aria-live="polite"></section>
+
+  <section class="card">
+    <div class="row">
+      <h2>Stress test</h2>
+      <span class="hint">Drag to move the coin price. Everything below re-prices live.</span>
+    </div>
+    <div class="slider">
+      <input id="shock" type="range" min="-80" max="200" step="1" value="0" aria-label="Price shock in percent">
+      <output id="shockOut"></output>
+    </div>
+    <p class="fine">Assumption: only coin value and P&amp;L re-price. Each company's reported mNAV is held at today's level (we do not invent an equity beta).</p>
+  </section>
+
+  <section class="card">
+    <h2>Breakeven ladder</h2>
+    <p class="hint">Each dot is a company's average cost per coin (only where disclosed). Left of the line = in profit, right = underwater.</p>
+    <div id="ladder"></div>
+  </section>
+
+  <section class="card" id="histCard">
+    <h2>SOL, last 90 days vs treasury cost basis</h2>
+    <p class="hint">Dashed lines: the holdings-weighted average cost of disclosed SOL treasuries, and the cheapest / most expensive disclosed company cost.</p>
+    <div id="hist"></div>
+  </section>
+
+  <section class="card">
+    <h2>Company table</h2>
+    <p class="hint">Click a header to sort. Risk score is computed at today's price. <b>n/d</b> = cost basis not disclosed in CoinGecko data (penalised as opacity in the risk score).</p>
+    <div class="scroll"><table id="tbl"></table></div>
+  </section>
+
+  <section class="card" id="chainCard">
+    <h2>On-chain cross-check (Solana mainnet RPC)</h2>
+    <div id="chain"></div>
+  </section>
+
+  <section class="card">
+    <h2>Scenario matrix</h2>
+    <div class="scroll"><table id="scen"></table></div>
+  </section>
+
+  <section class="card method">
+    <h2>Method &amp; limits</h2>
+    <ul>
+      <li><b>Spot</b> = current value ÷ coins held. <b>Avg cost</b> = total entry value ÷ coins held, only when CoinGecko has a disclosed, non-zero entry value.</li>
+      <li><b>Risk score (0–100, higher = more fragile)</b> = cost basis (≤50: underwater depth, or thin buffer when in profit) + mNAV (≤30: equity valued below its treasury) + opacity (20: cost basis undisclosed). A heuristic, not investment advice.</li>
+      <li>mNAV is CoinGecko's (market cap ÷ treasury value). Companies holding several assets are approximated per coin.</li>
+      <li>Treasury data is company-reported and may lag actual on-chain holdings.</li>
+    </ul>
+    <p class="attr">Data provided by <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">CoinGecko API</a>. Supply from Solana mainnet JSON-RPC.</p>
+  </section>
+</main>
+<footer class="wrap"><span>TreasuryWatch · MIT · built for the Long Tail hackathon (Analytics track)</span></footer>
+<script src="model.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
